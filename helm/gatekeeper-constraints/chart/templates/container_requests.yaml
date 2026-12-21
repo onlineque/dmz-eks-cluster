@@ -19,6 +19,7 @@ spec:
     - zabbix
     - airbyte
     - goldilocks
+    - falcon-system
   parameters:
     cpu: "{{ .Values.requests.cpu }}"
     memory: "{{ .Values.requests.memory }}"
